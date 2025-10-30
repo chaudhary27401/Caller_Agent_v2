@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+openai
+speechrecognition
+gtts
+pydub
+requests
+python-multipart
+pyaudio
